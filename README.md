@@ -58,13 +58,13 @@ Other tools I use or explore: `Hono` · `Quasar` · `Pinia` · `Prisma` · `Post
 
 ## 📊 GitHub metrics
 
-![Luna's GitHub statistics](https://github-readme-stats.vercel.app/api?username=lunagcezar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+![Luna's GitHub profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lunagcezar&theme=tokyonight)
 
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lunagcezar&layout=compact&theme=tokyonight&hide_border=true)
+![Luna's GitHub statistics](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lunagcezar&theme=tokyonight)
+
+![Most used languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lunagcezar&theme=tokyonight)
 
 ![GitHub contribution streak](https://streak-stats.demolab.com?user=lunagcezar&theme=tokyonight&hide_border=true)
-
-![GitHub contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=lunagcezar&theme=tokyo-night&hide_border=true)
 
 ---
 
